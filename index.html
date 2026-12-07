@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Lakeview Threading Salon website concept</title>
+<meta name="description" content="Concept site for Lakeview Threading Salon, 739 W Belmont Ave, Chicago. Not the business's live site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<p class="concept-note" role="note">Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.
+  <button type="button" class="note-btn" data-open-concept>About this concept</button>
+</p>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#/" aria-label="Lakeview Threading Salon, home">
+      <span class="brand-top">Lakeview</span>
+      <span class="brand-sub">Threading Salon</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/services" data-nav="services">Services and prices</a>
+      <a href="#/gallery" data-nav="gallery">Gallery</a>
+      <a href="#/visit" data-nav="visit">Visit</a>
+      <a class="nav-book" href="#/book" data-nav="book">Book</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<section class="page" data-page="home" aria-labelledby="h-home">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">739 W Belmont Ave, Lakeview</p>
+        <h1 id="h-home">Brows by thread. <span class="h1-price">$13.</span></h1>
+        <svg class="thread" viewBox="0 0 600 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22 C120 22 150 6 210 20 S 300 34 330 20 S 372 4 384 20 S 372 36 360 20 S 420 8 600 18" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        <p class="lede">Threading, waxing, facials, henna and herbal hair oil massage on Belmont. Walk in, or pick your services below and ask for a time.</p>
+        <div class="cta-row">
+          <a class="btn btn-solid" href="#/book">Build your visit</a>
+          <a class="btn btn-line" href="#/services">See all prices</a>
+        </div>
+        <p class="status" data-open-status aria-live="polite"></p>
+      </div>
+      <figure class="hero-fig">
+        <img src="img/henna-hand.webp" width="436" height="778" alt="A hand and forearm covered in detailed henna, resting on bright pink fabric" fetchpriority="high">
+        <figcaption>Henna from the salon's own gallery. From $15.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap section">
+    <h2>The quick list</h2>
+    <p class="sub">The services people ask for most often are an assumption on our part. The prices are the salon's own.</p>
+    <ul class="quick" data-quick></ul>
+    <p><a class="textlink" href="#/services">Full price list, 40 services</a></p>
+  </div>
+
+  <div class="band">
+    <div class="wrap band-grid">
+      <div>
+        <h2>What threading is</h2>
+        <p>A twisted thread lifts a clean line of hair in one pass. It is fast and precise, and nothing goes on your skin: no wax, no product. The salon describes it as gentle on any type of skin.</p>
+        <p><a class="textlink on-dark" href="#/services">Threading prices</a></p>
+      </div>
+      <img loading="lazy" src="img/threading-chair.webp" width="436" height="348" alt="A threader at the salon working on a client's brows with a length of thread">
+    </div>
+  </div>
+
+  <div class="wrap section two">
+    <div>
+      <h2>Hours</h2>
+      <dl class="hours" data-hours></dl>
+      <p class="fine">Walk-ins are always welcome.</p>
+    </div>
+    <div>
+      <h2>Find us</h2>
+      <p class="addr">739 W Belmont Ave<br>Chicago, IL 60657</p>
+      <p><span class="phone">(773) 348-0250</span></p>
+      <p class="rating">4.8 on Google from 232 reviews, checked December 7, 2026.</p>
+      <p><a class="textlink" href="#/visit">Directions and contact</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="page" data-page="services" aria-labelledby="h-services" hidden>
+  <div class="wrap section">
+    <p class="eyebrow">Services and prices</p>
+    <h1 id="h-services">Every price, on one page.</h1>
+    <p class="lede">Tap any service to add it to your visit. The running total stays at the bottom of the list.</p>
+    <nav class="jump" aria-label="Price list sections" data-jump></nav>
+    <div data-menu></div>
+    <p class="fine">Prices are from the salon's own price page, read on December 7, 2026. Confirm in the chair before your service.</p>
+  </div>
+  <div class="tray" data-tray hidden>
+    <div class="wrap tray-row">
+      <p class="tray-sum"><strong data-tray-count></strong> <span data-tray-total></span></p>
+      <a class="btn btn-solid" href="#/book">Request a time</a>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="page" data-page="book" aria-labelledby="h-book" hidden>
+  <div class="wrap section narrow">
+    <p class="eyebrow">Book</p>
+    <h1 id="h-book">Build your visit.</h1>
+    <p class="lede">Pick what you want, choose a day and time inside opening hours, and send the request. Or skip all of this and walk in.</p>
+
+    <div class="wired" role="note">
+      <strong>What is wired in this concept:</strong> the service picker, the total, and the opening hours check all work. The request saves on this device only and shows in the demo staff inbox. It does not reach the salon and it does not show live openings. To book today, call <span class="phone">(773) 348-0250</span>.
+    </div>
+
+    <form id="book-form" novalidate>
+      <fieldset>
+        <legend>1. Services</legend>
+        <div class="picked" data-picked></div>
+        <label class="lbl" for="add-service">Add a service</label>
+        <select id="add-service" data-add-service><option value="">Choose from the price list</option></select>
+        <p class="total-line">Estimated total: <strong data-form-total>$0</strong></p>
+        <p class="err" id="err-services" data-err="services" hidden></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Day and time</legend>
+        <div class="row2">
+          <div>
+            <label class="lbl" for="f-date">Preferred day</label>
+            <input type="date" id="f-date" name="date" required aria-describedby="err-when">
+          </div>
+          <div>
+            <label class="lbl" for="f-time">Preferred time</label>
+            <select id="f-time" name="time" required aria-describedby="err-when"><option value="">Pick a day first</option></select>
+          </div>
+        </div>
+        <p class="fine">Times listed are opening hours, not open chairs. The salon would confirm by phone or text.</p>
+        <p class="err" id="err-when" data-err="when" hidden></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. You</legend>
+        <label class="lbl" for="f-name">Name</label>
+        <input type="text" id="f-name" name="name" autocomplete="name" required aria-describedby="err-name">
+        <p class="err" id="err-name" data-err="name" hidden></p>
+        <label class="lbl" for="f-phone">Mobile number</label>
+        <input type="tel" id="f-phone" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="err-phone">
+        <p class="err" id="err-phone" data-err="phone" hidden></p>
+        <label class="lbl" for="f-note">Anything we should know <span class="opt">(optional)</span></label>
+        <textarea id="f-note" name="note" rows="3"></textarea>
+      </fieldset>
+
+      <button type="submit" class="btn btn-solid btn-wide">Send request (demo)</button>
+    </form>
+
+    <div class="done" data-done hidden tabindex="-1">
+      <h2>Saved as a demo request.</h2>
+      <p data-done-text></p>
+      <p>Nothing was sent to the salon. On the live site this would land in the staff inbox and the salon would confirm by phone or text.</p>
+      <p><button type="button" class="btn btn-line" data-again>Start another</button> <a class="textlink" href="#/admin">See the demo staff inbox</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="page" data-page="gallery" aria-labelledby="h-gallery" hidden>
+  <div class="wrap section">
+    <p class="eyebrow">Gallery</p>
+    <h1 id="h-gallery">Henna and the room.</h1>
+    <p class="lede">Photos from the salon's own gallery. Henna starts at $15.</p>
+    <div class="gal">
+      <figure class="tall"><img loading="lazy" src="img/henna-bridal.webp" width="436" height="782" alt="Dense henna running from the fingers up the forearm, with a peacock motif"><figcaption>Henna, hand and forearm</figcaption></figure>
+      <figure><img loading="lazy" src="img/henna-foot.webp" width="436" height="326" alt="Henna in paisley and flower patterns across the top of a foot"><figcaption>Henna, foot</figcaption></figure>
+      <figure class="tall"><img loading="lazy" src="img/henna-hand.webp" width="436" height="778" alt="A hand and forearm covered in detailed henna, resting on bright pink fabric"><figcaption>Henna, hand</figcaption></figure>
+      <figure><img loading="lazy" src="img/salon-floor.webp" width="436" height="330" alt="Inside the salon: a threader working on a client in a reclined chair, with curtained rooms behind"><figcaption>The threading floor</figcaption></figure>
+      <figure><img loading="lazy" src="img/waiting-area.webp" width="436" height="326" alt="The salon's waiting area with a black sofa and front desk"><figcaption>The waiting area</figcaption></figure>
+      <figure><img loading="lazy" src="img/threading-chair.webp" width="436" height="348" alt="A threader at the salon working on a client's brows with a length of thread"><figcaption>Brow threading</figcaption></figure>
+    </div>
+    <p><a class="btn btn-solid" href="#/book">Ask for a henna time</a></p>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="page" data-page="visit" aria-labelledby="h-visit" hidden>
+  <div class="wrap section">
+    <p class="eyebrow">Visit</p>
+    <h1 id="h-visit">739 W Belmont Ave.</h1>
+    <div class="two">
+      <div>
+        <h2>Address</h2>
+        <p class="addr">Lakeview Threading Salon<br>739 W Belmont Ave<br>Chicago, IL 60657</p>
+        <p><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&query=739+W+Belmont+Ave+Chicago+IL+60657" target="_blank" rel="noopener">Open in Google Maps</a></p>
+        <h2>Call or email</h2>
+        <p><span class="phone">(773) 348-0250</span> <button type="button" class="copy" data-copy="(773) 348-0250">Copy</button></p>
+        <p><span class="mail">lakeviewthreadingsalon@gmail.com</span> <button type="button" class="copy" data-copy="lakeviewthreadingsalon@gmail.com">Copy</button></p>
+        <p><a class="textlink" href="tel:+17733480250">Tap to call on a phone</a></p>
+      </div>
+      <div>
+        <h2>Hours</h2>
+        <dl class="hours" data-hours></dl>
+        <p class="status" data-open-status></p>
+        <p class="fine">Walk-ins are always welcome. Want a set time? <a class="textlink" href="#/book">Request one</a>.</p>
+        <img class="visit-img" loading="lazy" src="img/waiting-area.webp" width="436" height="326" alt="The salon's waiting area with a black sofa and front desk">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ADMIN -->
+<section class="page" data-page="admin" aria-labelledby="h-admin" hidden>
+  <div class="wrap section">
+    <p class="eyebrow">Demo staff inbox</p>
+    <h1 id="h-admin">Requests on this device.</h1>
+    <div class="wired" role="note"><strong>Demo only.</strong> These requests live in this browser's storage. Nobody else can see them and there is no login. The live version would sit behind a real staff login.</div>
+    <div data-inbox></div>
+    <p><button type="button" class="btn btn-line" data-clear>Clear demo requests</button></p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="brand foot-brand"><span class="brand-top">Lakeview</span><span class="brand-sub">Threading Salon</span></p>
+      <p>739 W Belmont Ave, Chicago, IL 60657<br><span class="phone">(773) 348-0250</span></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#/services">Services and prices</a>
+      <a href="#/book">Book</a>
+      <a href="#/gallery">Gallery</a>
+      <a href="#/visit">Visit</a>
+      <a href="#/admin">Staff inbox (demo)</a>
+    </nav>
+    <p class="foot-note">Concept by Jason Kemp. Not the business's live site. Nothing here books or charges. <button type="button" class="note-btn" data-open-concept>About this concept</button></p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="tel:+17733480250"><span>Call</span></a>
+  <a class="ab-main" href="#/book"><span>Book</span></a>
+  <a href="https://www.google.com/maps/search/?api=1&query=739+W+Belmont+Ave+Chicago+IL+60657" target="_blank" rel="noopener"><span>Directions</span></a>
+</nav>
+
+<!-- CONCEPT PANEL -->
+<div class="panel-back" data-panel hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title">
+    <div class="panel-head">
+      <h2 id="panel-title">About this concept</h2>
+      <button type="button" class="panel-x" data-close-concept aria-label="Close">Close</button>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Concept notes">
+      <button role="tab" id="t-today" aria-controls="p-today" aria-selected="true">Today</button>
+      <button role="tab" id="t-changed" aria-controls="p-changed" aria-selected="false" tabindex="-1">What changed</button>
+      <button role="tab" id="t-plan" aria-controls="p-plan" aria-selected="false" tabindex="-1">Plan</button>
+      <button role="tab" id="t-q" aria-controls="p-q" aria-selected="false" tabindex="-1">Questions</button>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="p-today" aria-labelledby="t-today">
+      <p>The current site already does the important things: real prices are posted, the phone number is easy to find, and the salon has a 4.8 on Google from 232 reviews. This is what a phone visitor ran into on December 7, 2026.</p>
+      <ul>
+        <li><strong>The booking form cannot book a brow.</strong> Its service menu offers Hair Cutting, Foot Massage and Nail Colors, which look left over from a template. Threading and waxing are not in it.</li>
+        <li><strong>The booking page says Wednesday is closed.</strong> The home page and Google both say Sunday.</li>
+        <li><strong>On a phone the header sits on top of the headline</strong>, and several icons show as empty boxes.</li>
+        <li><strong>Prices are one tap deep and have no dollar signs.</strong> The gallery mixes the salon's real henna and room photos with what look like stock images.</li>
+      </ul>
+      <div class="befores">
+        <figure><img loading="lazy" src="img/before-home.webp" width="360" height="720" alt="Screenshot of the current home page on a phone, with the salon name overlapping the headline"><figcaption>Home page, phone, Dec 7, 2026</figcaption></figure>
+        <figure><img loading="lazy" src="img/before-booking.webp" width="360" height="1260" alt="Screenshot of the current booking page on a phone, showing Wednesday closed and a generic form"><figcaption>Booking page, phone, Dec 7, 2026</figcaption></figure>
+      </div>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="p-changed" aria-labelledby="t-changed" hidden>
+      <ul>
+        <li><strong>The price list is the booking form.</strong> Tap services, see the total, ask for a time. All 40 prices come from the salon's own page.</li>
+        <li><strong>One set of hours</strong>, shown the same everywhere, with an open or closed line that reads the clock. The form will not accept a Sunday or an after-hours time.</li>
+        <li><strong>A phone bar with Call, Book and Directions</strong> on every page.</li>
+        <li><strong>Only the salon's own photos.</strong> Henna and the room, no stock faces.</li>
+        <li><strong>Walk-ins stay first.</strong> The site says so on the home page and next to the form.</li>
+      </ul>
+      <p>Not wired yet: requests save on this device only. Nothing reaches the salon.</p>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="p-plan" aria-labelledby="t-plan" hidden>
+      <ol>
+        <li>Fifteen minutes in the salon to confirm prices, hours and how requests should arrive (text, email or a tablet at the desk).</li>
+        <li>New photos of brows, henna and the room, taken by the salon or by Jason on a slow afternoon.</li>
+        <li>Wire the request form to a staff inbox with a real login.</li>
+        <li>Add the Google listing details for search, remove the concept labels, point lakeviewthreadingsalon.com at the new site.</li>
+      </ol>
+      <p><strong>Jason's proposal, open to adjust:</strong> a flat fee for the build and launch, with part of it taken as a service trade at the salon. Hosting on GitHub Pages has no monthly cost. Small updates like price changes are included for the first year.</p>
+    </div>
+    <div class="tabpanel" role="tabpanel" id="p-q" aria-labelledby="t-q" hidden>
+      <ul>
+        <li>How do appointment requests reach you today, and does the current form deliver them?</li>
+        <li>Would you rather get requests by text, by email, or on a screen at the desk?</li>
+        <li>Are the posted prices current? The list has both a 20 minute hair oil massage at $25 and a 25 minute herbal one at $30. Are those two services?</li>
+        <li>Which services do you want more of: brows, full face, body waxing, henna?</li>
+        <li>Are you happy for the photos showing staff to be used, and who should be named on the site?</li>
+        <li>Is there a train stop, parking tip or landmark you tell new clients about?</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
